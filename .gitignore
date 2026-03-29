@@ -1,0 +1,4 @@
+# Large files exceeding GitHub's 100MB limit
+*.shp
+nyc_yellow_taxi_trips.csv
+city_of_new_york.csv
